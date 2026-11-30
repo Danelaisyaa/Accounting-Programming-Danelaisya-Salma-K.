@@ -1,0 +1,20 @@
+.error-message {
+    color: rgb(255, 0, 0);
+    font-size: 0.85em;
+    margin-top: 2px;
+    margin-bottom: 10px;
+    display: block;
+}
+
+input.invalid {
+    border-color: rgb(255, 0, 0) !important;
+    box-shadow: 0 0 5px rgba(255, 0, 0, 0.3);
+}
+
+input {
+    margin-bottom: 5px;
+}
+
+fieldset {
+    margin-bottom: 15px;
+}
